@@ -123,3 +123,6 @@ The first-party code, examples, and documentation use the [Apache License 2.0](L
 The [third-party notices](NOTICE) identify library dependencies and adapted code.
 Each SDK package includes its own notice file. See the
 [notice maintenance instructions](docs/contributing.md#maintain-third-party-notices) when changing dependencies or builds.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L1 -->
